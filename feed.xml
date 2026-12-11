@@ -4,13 +4,314 @@
   <title>Kandilli Son Depremler</title>
   <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
   <description>Kandilli Rasathanesi son depremler RSS feed</description>
-  <lastBuildDate>Thu, 10 Dec 2026 16:00:25 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 08:01:10 +0000</lastBuildDate>
   
+    <item>
+      <title>M2.8 - MURATBEY-KAYNASLI (DUZCE) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-10:53:18-40.7473-31.3497-2.8</guid>
+      <description>Tarih: 2026.12.11 10:53:18 | Derinlik: 5.0 km | Konum: 40.7473, 31.3497</description>
+    </item>
+
+    <item>
+      <title>M2.8 - KOSELER-OVACIK (TUNCELI) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-10:32:58-39.4395-39.1212-2.8</guid>
+      <description>Tarih: 2026.12.11 10:32:58 | Derinlik: 10.4 km | Konum: 39.4395, 39.1212</description>
+    </item>
+
+    <item>
+      <title>M2.5 - GIRIT ADASI (AKDENIZ) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-10:14:17-35.0923-23.5373-2.5</guid>
+      <description>Tarih: 2026.12.11 10:14:17 | Derinlik: 12.5 km | Konum: 35.0923, 23.5373</description>
+    </item>
+
+    <item>
+      <title>M1.8 - FASIL-(BOLU) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-09:56:08-40.7880-31.6342-1.8</guid>
+      <description>Tarih: 2026.12.11 09:56:08 | Derinlik: 7.0 km | Konum: 40.7880, 31.6342</description>
+    </item>
+
+    <item>
+      <title>M2.5 - HIRKATEPE-BEYPAZARI (ANKARA) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-09:52:37-40.1752-31.7742-2.5</guid>
+      <description>Tarih: 2026.12.11 09:52:37 | Derinlik: 5.0 km | Konum: 40.1752, 31.7742</description>
+    </item>
+
+    <item>
+      <title>M1.9 - SARNICKOY-(MUGLA) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-09:51:07-37.0825-28.1270-1.9</guid>
+      <description>Tarih: 2026.12.11 09:51:07 | Derinlik: 12.0 km | Konum: 37.0825, 28.1270</description>
+    </item>
+
+    <item>
+      <title>M2.2 - YESILCELE-(BOLU) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-09:50:46-40.8330-31.6847-2.2</guid>
+      <description>Tarih: 2026.12.11 09:50:46 | Derinlik: 4.3 km | Konum: 40.8330, 31.6847</description>
+    </item>
+
+    <item>
+      <title>M1.8 - AKDENIZ İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-09:38:15-35.5302-29.2808-1.8</guid>
+      <description>Tarih: 2026.12.11 09:38:15 | Derinlik: 5.0 km | Konum: 35.5302, 29.2808</description>
+    </item>
+
+    <item>
+      <title>M1.6 - PAYAMBURNU-GOKSUN (KAHRAMANMARAS) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-09:16:41-37.8442-36.2917-1.6</guid>
+      <description>Tarih: 2026.12.11 09:16:41 | Derinlik: 5.3 km | Konum: 37.8442, 36.2917</description>
+    </item>
+
+    <item>
+      <title>M1.3 - DOKUZTAY-AFSIN (KAHRAMANMARAS) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-08:53:22-38.4920-36.8943-1.3</guid>
+      <description>Tarih: 2026.12.11 08:53:22 | Derinlik: 16.1 km | Konum: 38.4920, 36.8943</description>
+    </item>
+
+    <item>
+      <title>M1.3 - KOBAKLAR-GORDES (MANISA) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-08:09:15-39.0810-28.3763-1.3</guid>
+      <description>Tarih: 2026.12.11 08:09:15 | Derinlik: 10.4 km | Konum: 39.0810, 28.3763</description>
+    </item>
+
+    <item>
+      <title>M4.3 - YESILCELE-(BOLU) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-08:01:57-40.8347-31.6737-4.3</guid>
+      <description>Tarih: 2026.12.11 08:01:57 | Derinlik: 6.3 km | Konum: 40.8347, 31.6737</description>
+    </item>
+
+    <item>
+      <title>M2.4 - GOLCUK-(BOLU) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-06:27:50-40.8333-31.6733-2.4</guid>
+      <description>Tarih: 2026.12.11 06:27:50 | Derinlik: 4.5 km | Konum: 40.8333, 31.6733</description>
+    </item>
+
+    <item>
+      <title>M1.7 - ISIKLAR-SINDIRGI (BALIKESIR) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-06:26:47-39.1622-28.2782-1.7</guid>
+      <description>Tarih: 2026.12.11 06:26:47 | Derinlik: 12.1 km | Konum: 39.1622, 28.2782</description>
+    </item>
+
+    <item>
+      <title>M3.1 - YESILCELE-(BOLU) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-06:16:19-40.8360-31.6732-3.1</guid>
+      <description>Tarih: 2026.12.11 06:16:19 | Derinlik: 4.3 km | Konum: 40.8360, 31.6732</description>
+    </item>
+
+    <item>
+      <title>M3.1 - CUKUROREN-(BOLU) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-06:15:04-40.8320-31.6535-3.1</guid>
+      <description>Tarih: 2026.12.11 06:15:04 | Derinlik: 3.9 km | Konum: 40.8320, 31.6535</description>
+    </item>
+
+    <item>
+      <title>M2.3 - CUKUROREN-(BOLU) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-06:13:37-40.8298-31.6612-2.3</guid>
+      <description>Tarih: 2026.12.11 06:13:37 | Derinlik: 6.4 km | Konum: 40.8298, 31.6612</description>
+    </item>
+
+    <item>
+      <title>M1.0 - KARACAKAS-SOMA (MANISA) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-05:50:44-39.2085-27.7627-1.0</guid>
+      <description>Tarih: 2026.12.11 05:50:44 | Derinlik: 6.2 km | Konum: 39.2085, 27.7627</description>
+    </item>
+
+    <item>
+      <title>M1.4 - IRIAGAC-YAZIHAN (MALATYA) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-05:39:28-38.5442-38.0067-1.4</guid>
+      <description>Tarih: 2026.12.11 05:39:28 | Derinlik: 5.0 km | Konum: 38.5442, 38.0067</description>
+    </item>
+
+    <item>
+      <title>M3.3 - KOSKKOY-YAKUTIYE (ERZURUM) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-05:22:27-40.0597-41.4187-3.3</guid>
+      <description>Tarih: 2026.12.11 05:22:27 | Derinlik: 5.2 km | Konum: 40.0597, 41.4187</description>
+    </item>
+
+    <item>
+      <title>M2.2 - TURKIYE-IRAN SINIR BOLGESI İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-05:10:19-38.7165-44.6273-2.2</guid>
+      <description>Tarih: 2026.12.11 05:10:19 | Derinlik: 5.0 km | Konum: 38.7165, 44.6273</description>
+    </item>
+
+    <item>
+      <title>M1.9 - KIBRIS RUM KESIMI İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-04:15:51-35.0085-32.4743-1.9</guid>
+      <description>Tarih: 2026.12.11 04:15:51 | Derinlik: 13.0 km | Konum: 35.0085, 32.4743</description>
+    </item>
+
+    <item>
+      <title>M1.4 - SINDIRGI (BALIKESIR) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-04:02:25-39.2262-28.1728-1.4</guid>
+      <description>Tarih: 2026.12.11 04:02:25 | Derinlik: 6.7 km | Konum: 39.2262, 28.1728</description>
+    </item>
+
+    <item>
+      <title>M1.9 - MIDILLI ADASI (EGE DENIZI) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-03:09:05-39.3487-26.3430-1.9</guid>
+      <description>Tarih: 2026.12.11 03:09:05 | Derinlik: 15.5 km | Konum: 39.3487, 26.3430</description>
+    </item>
+
+    <item>
+      <title>M1.8 - KIZILKAYA-DALAMAN (MUGLA) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-02:50:21-36.8873-28.8693-1.8</guid>
+      <description>Tarih: 2026.12.11 02:50:21 | Derinlik: 10.7 km | Konum: 36.8873, 28.8693</description>
+    </item>
+
+    <item>
+      <title>M1.3 - KORKMAZ-GOKSUN (KAHRAMANMARAS) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-02:38:03-38.0855-36.7807-1.3</guid>
+      <description>Tarih: 2026.12.11 02:38:03 | Derinlik: 10.6 km | Konum: 38.0855, 36.7807</description>
+    </item>
+
+    <item>
+      <title>M1.1 - KARACA-MARMARIS (MUGLA) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-01:57:15-36.9560-28.1598-1.1</guid>
+      <description>Tarih: 2026.12.11 01:57:15 | Derinlik: 1.5 km | Konum: 36.9560, 28.1598</description>
+    </item>
+
+    <item>
+      <title>M1.5 - KOSELER-OVACIK (TUNCELI) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-01:40:39-39.4503-39.1520-1.5</guid>
+      <description>Tarih: 2026.12.11 01:40:39 | Derinlik: 14.5 km | Konum: 39.4503, 39.1520</description>
+    </item>
+
+    <item>
+      <title>M1.5 - GUROBASI-DOGANSEHIR (MALATYA) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-00:14:58-38.0733-38.0503-1.5</guid>
+      <description>Tarih: 2026.12.11 00:14:58 | Derinlik: 2.4 km | Konum: 38.0733, 38.0503</description>
+    </item>
+
+    <item>
+      <title>M2.7 - AKGUMUS-ANDIRIN (KAHRAMANMARAS) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.11-00:10:26-37.7547-36.5358-2.7</guid>
+      <description>Tarih: 2026.12.11 00:10:26 | Derinlik: 5.7 km | Konum: 37.7547, 36.5358</description>
+    </item>
+
+    <item>
+      <title>M2.1 - TURKIYE-IRAN SINIR BOLGESI İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-22:44:05-38.6650-44.5755-2.1</guid>
+      <description>Tarih: 2026.12.10 22:44:05 | Derinlik: 5.0 km | Konum: 38.6650, 44.5755</description>
+    </item>
+
+    <item>
+      <title>M1.7 - KOCKALE-(ELAZIG) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-22:28:59-38.5655-39.4778-1.7</guid>
+      <description>Tarih: 2026.12.10 22:28:59 | Derinlik: 6.7 km | Konum: 38.5655, 39.4778</description>
+    </item>
+
+    <item>
+      <title>M1.7 - ORMANICI-SINDIRGI (BALIKESIR) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-22:14:45-39.2038-28.1343-1.7</guid>
+      <description>Tarih: 2026.12.10 22:14:45 | Derinlik: 9.8 km | Konum: 39.2038, 28.1343</description>
+    </item>
+
+    <item>
+      <title>M3.5 - TURKIYE-IRAN SINIR BOLGESI İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-21:57:27-38.7208-44.6875-3.5</guid>
+      <description>Tarih: 2026.12.10 21:57:27 | Derinlik: 1.6 km | Konum: 38.7208, 44.6875</description>
+    </item>
+
+    <item>
+      <title>M2.5 - YILDIZLI-AKCAABAT (TRABZON) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-21:25:51-41.0502-39.6628-2.5</guid>
+      <description>Tarih: 2026.12.10 21:25:51 | Derinlik: 7.2 km | Konum: 41.0502, 39.6628</description>
+    </item>
+
+    <item>
+      <title>M1.7 - SEMERCILER-(BOLU) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-20:19:58-40.8432-31.8102-1.7</guid>
+      <description>Tarih: 2026.12.10 20:19:58 | Derinlik: 18.5 km | Konum: 40.8432, 31.8102</description>
+    </item>
+
+    <item>
+      <title>M1.7 - DEGIRMENDERESI-(BOLU) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-20:17:46-40.8243-31.7498-1.7</guid>
+      <description>Tarih: 2026.12.10 20:17:46 | Derinlik: 6.6 km | Konum: 40.8243, 31.7498</description>
+    </item>
+
+    <item>
+      <title>M1.4 - DENIZKOY-DIKILI (IZMIR) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-19:05:06-38.9202-26.7545-1.4</guid>
+      <description>Tarih: 2026.12.10 19:05:06 | Derinlik: 12.9 km | Konum: 38.9202, 26.7545</description>
+    </item>
+
+    <item>
+      <title>M1.5 - AYVACIK-SAIMBEYLI (ADANA) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-18:29:17-37.8182-36.1555-1.5</guid>
+      <description>Tarih: 2026.12.10 18:29:17 | Derinlik: 7.7 km | Konum: 37.8182, 36.1555</description>
+    </item>
+
+    <item>
+      <title>M2.0 - EGE DENIZI İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-18:26:03-35.9925-27.1723-2.0</guid>
+      <description>Tarih: 2026.12.10 18:26:03 | Derinlik: 13.7 km | Konum: 35.9925, 27.1723</description>
+    </item>
+
+    <item>
+      <title>M1.6 - SINDIRGI (BALIKESIR) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-18:23:04-39.2565-28.1778-1.6</guid>
+      <description>Tarih: 2026.12.10 18:23:04 | Derinlik: 8.3 km | Konum: 39.2565, 28.1778</description>
+    </item>
+
+    <item>
+      <title>M1.6 - BEKCITEPE-SIVRICE (ELAZIG) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-18:17:25-38.4948-39.2928-1.6</guid>
+      <description>Tarih: 2026.12.10 18:17:25 | Derinlik: 4.9 km | Konum: 38.4948, 39.2928</description>
+    </item>
+
     <item>
       <title>M2.1 - SINANDEDE-SINDIRGI (BALIKESIR) İlksel</title>
       <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
       <guid>2026.12.10-17:32:12-39.1777-28.1665-2.1</guid>
       <description>Tarih: 2026.12.10 17:32:12 | Derinlik: 11.2 km | Konum: 39.1777, 28.1665</description>
+    </item>
+
+    <item>
+      <title>M1.7 - TEKIR-(KAHRAMANMARAS) İlksel</title>
+      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
+      <guid>2026.12.10-17:10:51-37.9285-36.6623-1.7</guid>
+      <description>Tarih: 2026.12.10 17:10:51 | Derinlik: 1.5 km | Konum: 37.9285, 36.6623</description>
     </item>
 
     <item>
@@ -53,307 +354,6 @@
       <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
       <guid>2026.12.10-15:39:27-38.3498-44.6923-2.8</guid>
       <description>Tarih: 2026.12.10 15:39:27 | Derinlik: 5.0 km | Konum: 38.3498, 44.6923</description>
-    </item>
-
-    <item>
-      <title>M3.0 - BOYALIK-ILIC (ERZINCAN) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-15:24:39-39.5568-38.6042-3.0</guid>
-      <description>Tarih: 2026.12.10 15:24:39 | Derinlik: 6.8 km | Konum: 39.5568, 38.6042</description>
-    </item>
-
-    <item>
-      <title>M1.1 - YENIKARABAG-SULTANDAGI (AFYONKARAHISAR) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-15:23:29-38.6160-31.3362-1.1</guid>
-      <description>Tarih: 2026.12.10 15:23:29 | Derinlik: 16.1 km | Konum: 38.6160, 31.3362</description>
-    </item>
-
-    <item>
-      <title>M1.5 - TAVAKLI ACIKLARI-CANAKKALE (EGE DENIZI) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-15:11:32-39.6177-26.0197-1.5</guid>
-      <description>Tarih: 2026.12.10 15:11:32 | Derinlik: 7.2 km | Konum: 39.6177, 26.0197</description>
-    </item>
-
-    <item>
-      <title>M1.1 - SEKI-ALANYA (ANTALYA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-14:39:38-36.4570-32.1467-1.1</guid>
-      <description>Tarih: 2026.12.10 14:39:38 | Derinlik: 17.2 km | Konum: 36.4570, 32.1467</description>
-    </item>
-
-    <item>
-      <title>M1.9 - HIRKATEPE-BEYPAZARI (ANKARA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-14:39:25-40.1997-31.7372-1.9</guid>
-      <description>Tarih: 2026.12.10 14:39:25 | Derinlik: 8.7 km | Konum: 40.1997, 31.7372</description>
-    </item>
-
-    <item>
-      <title>M2.0 - ARIKONAK-SINCIK (ADIYAMAN) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-14:33:14-38.1320-38.5732-2.0</guid>
-      <description>Tarih: 2026.12.10 14:33:14 | Derinlik: 3.6 km | Konum: 38.1320, 38.5732</description>
-    </item>
-
-    <item>
-      <title>M1.6 - KUSADASI KORFEZI (EGE DENIZI) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-14:31:18-37.8238-27.0273-1.6</guid>
-      <description>Tarih: 2026.12.10 14:31:18 | Derinlik: 14.9 km | Konum: 37.8238, 27.0273</description>
-    </item>
-
-    <item>
-      <title>M2.7 - HALILBEYLI-SAIMBEYLI (ADANA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-14:06:21-37.7537-36.1547-2.7</guid>
-      <description>Tarih: 2026.12.10 14:06:21 | Derinlik: 5.0 km | Konum: 37.7537, 36.1547</description>
-    </item>
-
-    <item>
-      <title>M2.1 - KOYUNGOLU-OVACIK (TUNCELI) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-13:29:55-39.4013-39.0910-2.1</guid>
-      <description>Tarih: 2026.12.10 13:29:55 | Derinlik: 2.0 km | Konum: 39.4013, 39.0910</description>
-    </item>
-
-    <item>
-      <title>M1.4 - ALTINKUSAK-(ELAZIG) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-13:08:41-38.7955-39.0943-1.4</guid>
-      <description>Tarih: 2026.12.10 13:08:41 | Derinlik: 25.0 km | Konum: 38.7955, 39.0943</description>
-    </item>
-
-    <item>
-      <title>M0.9 - BOZALAN-SAVASTEPE (BALIKESIR) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-12:46:48-39.4860-27.6692-0.9</guid>
-      <description>Tarih: 2026.12.10 12:46:48 | Derinlik: 5.2 km | Konum: 39.4860, 27.6692</description>
-    </item>
-
-    <item>
-      <title>M1.2 - KOCABAS-HONAZ (DENIZLI) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-12:36:35-37.8365-29.3195-1.2</guid>
-      <description>Tarih: 2026.12.10 12:36:35 | Derinlik: 13.8 km | Konum: 37.8365, 29.3195</description>
-    </item>
-
-    <item>
-      <title>M1.0 - ISIKLI-SILIFKE (MERSIN) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-12:33:45-36.2590-33.6600-1.0</guid>
-      <description>Tarih: 2026.12.10 12:33:45 | Derinlik: 0.0 km | Konum: 36.2590, 33.6600</description>
-    </item>
-
-    <item>
-      <title>M1.0 - AKDERE-SILIFKE (MERSIN) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-12:32:19-36.2435-33.7868-1.0</guid>
-      <description>Tarih: 2026.12.10 12:32:19 | Derinlik: 0.0 km | Konum: 36.2435, 33.7868</description>
-    </item>
-
-    <item>
-      <title>M0.6 - KATRANDAGI-EMET (KUTAHYA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-12:17:29-39.2377-29.0333-0.6</guid>
-      <description>Tarih: 2026.12.10 12:17:29 | Derinlik: 11.9 km | Konum: 39.2377, 29.0333</description>
-    </item>
-
-    <item>
-      <title>M1.7 - BELENLI-KAS (ANTALYA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-12:16:28-36.2280-29.7225-1.7</guid>
-      <description>Tarih: 2026.12.10 12:16:28 | Derinlik: 15.3 km | Konum: 36.2280, 29.7225</description>
-    </item>
-
-    <item>
-      <title>M0.9 - YESILDERE-SIMAV (KUTAHYA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-12:16:18-39.2790-28.9870-0.9</guid>
-      <description>Tarih: 2026.12.10 12:16:18 | Derinlik: 11.3 km | Konum: 39.2790, 28.9870</description>
-    </item>
-
-    <item>
-      <title>M1.6 - KIRKGECIT-PINARBASI (KAYSERI) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-11:55:25-38.7063-36.5362-1.6</guid>
-      <description>Tarih: 2026.12.10 11:55:25 | Derinlik: 5.0 km | Konum: 38.7063, 36.5362</description>
-    </item>
-
-    <item>
-      <title>M1.7 - AKDAM-KOZAN (ADANA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-11:30:43-37.5387-35.6513-1.7</guid>
-      <description>Tarih: 2026.12.10 11:30:43 | Derinlik: 12.8 km | Konum: 37.5387, 35.6513</description>
-    </item>
-
-    <item>
-      <title>M1.5 - AKDENIZ İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-11:20:14-35.8145-33.3980-1.5</guid>
-      <description>Tarih: 2026.12.10 11:20:14 | Derinlik: 3.8 km | Konum: 35.8145, 33.3980</description>
-    </item>
-
-    <item>
-      <title>M1.5 - YESILDERE-SIMAV (KUTAHYA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-11:12:53-39.2602-29.0083-1.5</guid>
-      <description>Tarih: 2026.12.10 11:12:53 | Derinlik: 10.9 km | Konum: 39.2602, 29.0083</description>
-    </item>
-
-    <item>
-      <title>M1.5 - TATLAR-NURHAK (KAHRAMANMARAS) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-11:09:31-37.9872-37.5633-1.5</guid>
-      <description>Tarih: 2026.12.10 11:09:31 | Derinlik: 15.0 km | Konum: 37.9872, 37.5633</description>
-    </item>
-
-    <item>
-      <title>M1.3 - AYDINCIK ACIKLARI-MERSIN (AKDENIZ) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-11:05:00-35.8785-33.3280-1.3</guid>
-      <description>Tarih: 2026.12.10 11:05:00 | Derinlik: 5.0 km | Konum: 35.8785, 33.3280</description>
-    </item>
-
-    <item>
-      <title>M2.7 - AYDINCIK ACIKLARI-MERSIN (AKDENIZ) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-11:03:18-35.8940-33.3440-2.7</guid>
-      <description>Tarih: 2026.12.10 11:03:18 | Derinlik: 5.0 km | Konum: 35.8940, 33.3440</description>
-    </item>
-
-    <item>
-      <title>M1.6 - CAMLICA-GURUN (SIVAS) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-10:35:16-38.8085-37.2932-1.6</guid>
-      <description>Tarih: 2026.12.10 10:35:16 | Derinlik: 7.5 km | Konum: 38.8085, 37.2932</description>
-    </item>
-
-    <item>
-      <title>M2.3 - KOSELER-OVACIK (TUNCELI) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-10:30:59-39.4093-39.1108-2.3</guid>
-      <description>Tarih: 2026.12.10 10:30:59 | Derinlik: 6.4 km | Konum: 39.4093, 39.1108</description>
-    </item>
-
-    <item>
-      <title>M2.0 - YUNANISTAN İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-10:29:40-39.9342-23.5158-2.0</guid>
-      <description>Tarih: 2026.12.10 10:29:40 | Derinlik: 5.0 km | Konum: 39.9342, 23.5158</description>
-    </item>
-
-    <item>
-      <title>M1.0 - CANKURTARAN-KESKIN (KIRIKKALE) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-10:10:54-39.7210-33.5460-1.0</guid>
-      <description>Tarih: 2026.12.10 10:10:54 | Derinlik: 5.0 km | Konum: 39.7210, 33.5460</description>
-    </item>
-
-    <item>
-      <title>M1.5 - AKTAS-KEMAH (ERZINCAN) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-10:09:10-39.7828-39.0847-1.5</guid>
-      <description>Tarih: 2026.12.10 10:09:10 | Derinlik: 23.4 km | Konum: 39.7828, 39.0847</description>
-    </item>
-
-    <item>
-      <title>M1.3 - KICIR-SIMAV (KUTAHYA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-09:46:30-39.2830-28.7527-1.3</guid>
-      <description>Tarih: 2026.12.10 09:46:30 | Derinlik: 21.1 km | Konum: 39.2830, 28.7527</description>
-    </item>
-
-    <item>
-      <title>M1.6 - AKKOPRU-KOYCEGIZ (MUGLA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-09:41:56-36.9957-28.9660-1.6</guid>
-      <description>Tarih: 2026.12.10 09:41:56 | Derinlik: 11.4 km | Konum: 36.9957, 28.9660</description>
-    </item>
-
-    <item>
-      <title>M1.8 - AKDENIZ İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-09:34:25-36.1575-28.7338-1.8</guid>
-      <description>Tarih: 2026.12.10 09:34:25 | Derinlik: 6.8 km | Konum: 36.1575, 28.7338</description>
-    </item>
-
-    <item>
-      <title>M2.7 - KEDEK-KEMAH (ERZINCAN) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-08:54:49-39.8520-39.0232-2.7</guid>
-      <description>Tarih: 2026.12.10 08:54:49 | Derinlik: 5.7 km | Konum: 39.8520, 39.0232</description>
-    </item>
-
-    <item>
-      <title>M1.4 - DENIZKOY-DIKILI (IZMIR) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-08:49:32-38.9455-26.7338-1.4</guid>
-      <description>Tarih: 2026.12.10 08:49:32 | Derinlik: 18.1 km | Konum: 38.9455, 26.7338</description>
-    </item>
-
-    <item>
-      <title>M1.7 - SAKARYA İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-08:33:01-40.7768-30.4198-1.7</guid>
-      <description>Tarih: 2026.12.10 08:33:01 | Derinlik: 13.7 km | Konum: 40.7768, 30.4198</description>
-    </item>
-
-    <item>
-      <title>M2.3 - GIRIT ADASI (AKDENIZ) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-07:17:15-36.1085-23.5402-2.3</guid>
-      <description>Tarih: 2026.12.10 07:17:15 | Derinlik: 6.7 km | Konum: 36.1085, 23.5402</description>
-    </item>
-
-    <item>
-      <title>M0.7 - SUYUGUZEL-BALA (ANKARA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-07:15:19-39.3588-33.1943-0.7</guid>
-      <description>Tarih: 2026.12.10 07:15:19 | Derinlik: 10.6 km | Konum: 39.3588, 33.1943</description>
-    </item>
-
-    <item>
-      <title>M1.7 - TUTAK-DOGUBAYAZIT (AGRI) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-06:54:42-39.7460-43.7835-1.7</guid>
-      <description>Tarih: 2026.12.10 06:54:42 | Derinlik: 14.3 km | Konum: 39.7460, 43.7835</description>
-    </item>
-
-    <item>
-      <title>M1.6 - EGE DENIZI İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-06:48:16-35.9792-27.1920-1.6</guid>
-      <description>Tarih: 2026.12.10 06:48:16 | Derinlik: 4.2 km | Konum: 35.9792, 27.1920</description>
-    </item>
-
-    <item>
-      <title>M2.2 - AKDENIZ İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-06:25:14-35.6732-30.4315-2.2</guid>
-      <description>Tarih: 2026.12.10 06:25:14 | Derinlik: 5.0 km | Konum: 35.6732, 30.4315</description>
-    </item>
-
-    <item>
-      <title>M1.4 - DAGYENIKOY-TURGUTLU (MANISA) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-06:17:29-38.3963-27.7938-1.4</guid>
-      <description>Tarih: 2026.12.10 06:17:29 | Derinlik: 13.2 km | Konum: 38.3963, 27.7938</description>
-    </item>
-
-    <item>
-      <title>M1.2 - CANDARLI KORFEZI (EGE DENIZI) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-06:12:30-38.9078-26.7673-1.2</guid>
-      <description>Tarih: 2026.12.10 06:12:30 | Derinlik: 4.5 km | Konum: 38.9078, 26.7673</description>
-    </item>
-
-    <item>
-      <title>M1.5 - ARMUTLU-PAZARCIK (KAHRAMANMARAS) İlksel</title>
-      <link>http://www.koeri.boun.edu.tr/scripts/lst8.asp</link>
-      <guid>2026.12.10-05:59:59-37.5297-37.2227-1.5</guid>
-      <description>Tarih: 2026.12.10 05:59:59 | Derinlik: 4.3 km | Konum: 37.5297, 37.2227</description>
     </item>
 
 </channel>
